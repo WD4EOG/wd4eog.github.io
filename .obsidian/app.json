@@ -4,5 +4,6 @@
   "newLinkFormat": "absolute",
   "newFileLocation": "folder",
   "newFileFolderPath": "_drafts",
-  "attachmentFolderPath": "assets/images"
+  "attachmentFolderPath": "assets/images",
+  "showUnsupportedFiles": true
 }
