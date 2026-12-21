@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wd4eog.github.io/sitemap.xml
