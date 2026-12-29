@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_pages/qr.md",
+                "file": "_drafts/2026-09-01-Bike-packing-route.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "qr"
+              "title": "2026-09-01-Bike-packing-route"
             }
           }
         ]
@@ -204,9 +204,9 @@
   },
   "active": "780fc31511ae68ed",
   "lastOpenFiles": [
+    "_pages/qr.md",
     "_pages/officers.md",
     "_pages/blog.md",
-    "_pages/qr.md",
     "assets/other/clemson-radio-club-meeting.ics",
     "assets/other",
     "_drafts/2026-09-28-sample-Hasith.md",
